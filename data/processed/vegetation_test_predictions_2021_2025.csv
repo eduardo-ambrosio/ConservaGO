@@ -1,0 +1,146 @@
+﻿id,name,sphere,year,boundary_ha,prediction_pct,prediction_ha,model
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2021,241476.648036,89.77547516644279,216786.80819031765,random_forest
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2021,133197.556728,99.58969159919488,132651.03596307785,random_forest
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2021,9.178129,84.45589143031691,7.751470663574431,random_forest
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2021,17219.588293,33.022385060879586,5686.318752012602,random_forest
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2021,35420.950211,35.23387921537137,12480.17481428057,random_forest
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2021,907631.112031,83.62368005728356,758994.5372251683,random_forest
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2021,12377.308895,97.8045308740157,12105.568899582566,random_forest
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2021,2016.820017,74.78078999753694,1508.1939415410588,random_forest
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2021,28741.495053,51.1929631788756,14713.622979540642,random_forest
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2021,2873.093941,81.86361700317889,2352.0186200017783,random_forest
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2021,2839.013895,54.34955950631839,1542.9915462556726,random_forest
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2021,2847.311606,72.48299387699299,2063.816697035891,random_forest
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2021,4221.805179,77.57405779952661,3275.025589740868,random_forest
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2021,56886.826888,84.93413388782992,48316.33371359194,random_forest
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2021,24.858166,84.94175944288253,21.114963565632415,random_forest
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2021,847.291316,79.65457846038751,674.9063260912699,random_forest
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2021,2205.302936,87.82419343562209,1936.7895163540932,random_forest
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2021,6833.091701,99.39123494101473,6791.49422627589,random_forest
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2021,5727.4713,97.38825187563147,5577.884175748503,random_forest
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2021,156.99009,54.528485829881156,85.60431897996769,random_forest
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2021,4629.563042,85.2817992561605,3948.1746599158373,random_forest
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2021,940.562423,85.73594113482443,806.4000453195582,random_forest
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2021,71585.524698,27.41664395026362,19626.348426378685,random_forest
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2021,49054.720401,76.05455604564196,37308.3498204115,random_forest
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2021,33197.951357,91.5591995723485,30395.778536886806,random_forest
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2021,36539.758727,53.571956930670595,19575.06380779939,random_forest
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2021,22091.65778,55.84053029349581,12336.098854976324,random_forest
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2021,7697.368846,88.30951152486783,6797.508828169956,random_forest
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2021,9476.514365,92.42900325298442,8759.047770695386,random_forest
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2022,241476.648036,89.7588974058391,216746.77676969243,random_forest
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2022,133197.556728,99.59296215146696,132655.3922587958,random_forest
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2022,9.178129,84.52243130599285,7.757577779200409,random_forest
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2022,17219.588293,33.001877091900845,5682.787364187207,random_forest
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2022,35420.950211,35.240075739919504,12482.369682155577,random_forest
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2022,907631.112031,83.38653502055037,756842.1350911405,random_forest
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2022,12377.308895,97.78478396206316,12103.124763292977,random_forest
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2022,2016.820017,74.93393312995813,1511.2825628903904,random_forest
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2022,28741.495053,51.18089292256278,14710.153807419607,random_forest
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2022,2873.093941,82.25559697826685,2363.280572915964,random_forest
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2022,2839.013895,54.364388102066506,1543.412532149395,random_forest
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2022,2847.311606,72.45409609020798,2062.993886998884,random_forest
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2022,4221.805179,77.85202745736655,3286.760927151603,random_forest
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2022,56886.826888,84.88705296219501,48289.55086892876,random_forest
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2022,24.858166,84.8849350760382,21.100838070193802,random_forest
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2022,847.291316,79.7296603509291,675.5424884297173,random_forest
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2022,2205.302936,87.76729942002923,1935.5348309578155,random_forest
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2022,6833.091701,99.37796768675648,6790.587662626219,random_forest
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2022,5727.4713,97.28486404623457,5571.962667492105,random_forest
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2022,156.99009,54.47994461189524,85.52811407816449,random_forest
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2022,4629.563042,84.93822772931559,3932.26879948619,random_forest
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2022,940.562423,85.42878489884097,803.5110491839968,random_forest
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2022,71585.524698,27.41664395026363,19626.348426378692,random_forest
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2022,49054.720401,76.1198525416835,37340.380833976335,random_forest
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2022,33197.951357,91.54291598060685,30390.37271802124,random_forest
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2022,36539.758727,53.56789721344311,19573.580396919468,random_forest
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2022,22091.65778,55.83937937064817,12335.844597039511,random_forest
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2022,7697.368846,87.9270299685706,6768.067812013836,random_forest
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2022,9476.514365,92.39742947837249,8756.055677408714,random_forest
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2023,241476.648036,89.77362974403145,216782.35192613665,random_forest
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2023,133197.556728,99.5917144159088,132653.73030551788,random_forest
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2023,9.178129,84.58597573500707,7.763409968867648,random_forest
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2023,17219.588293,33.0015213653282,5682.726109535949,random_forest
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2023,35420.950211,35.2400757399195,12482.369682155575,random_forest
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2023,907631.112031,83.65510778658592,759279.7850741213,random_forest
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2023,12377.308895,97.77078372344307,12101.391910512932,random_forest
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2023,2016.820017,75.16916318554014,1516.0267297373687,random_forest
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2023,28741.495053,51.15762977298915,14703.467630435729,random_forest
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2023,2873.093941,82.56835301263668,2372.266347589555,random_forest
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2023,2839.013895,54.361814868158675,1543.3394776812006,random_forest
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2023,2847.311606,72.43305836992599,2062.3948775476574,random_forest
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2023,4221.805179,78.23774248155426,3303.045064018941,random_forest
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2023,56886.826888,84.89884678067887,48296.25999803315,random_forest
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2023,24.858166,84.90675533279973,21.10626218584121,random_forest
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2023,847.291316,79.73598426931765,675.5960704410546,random_forest
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2023,2205.302936,87.73456716549197,1934.8129855874865,random_forest
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2023,6833.091701,99.36179669531106,6789.482683951792,random_forest
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2023,5727.4713,97.10272946521278,5561.530961636705,random_forest
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2023,156.99009,54.4435338926653,85.47095285727578,random_forest
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2023,4629.563042,84.81802860625437,3926.70410530814,random_forest
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2023,940.562423,84.91036101318474,798.6349489236577,random_forest
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2023,71585.524698,27.41664395026362,19626.348426378685,random_forest
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2023,49054.720401,76.21677167305735,37387.92424288685,random_forest
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2023,33197.951357,91.64964350703097,30425.80407032805,random_forest
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2023,36539.758727,53.591487688948355,19582.20029975164,random_forest
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2023,22091.65778,55.87517928616839,12343.753391861768,random_forest
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2023,7697.368846,87.35233966811425,6723.831779865527,random_forest
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2023,9476.514365,92.4287997807606,8759.028488620868,random_forest
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2024,241476.648036,89.7768916009985,216790.2285490044,random_forest
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2024,133197.556728,99.591078602491,132652.88341758001,random_forest
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2024,9.178129,84.64776775286899,7.769081319978717,random_forest
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2024,17219.588293,33.003356791888756,5683.042162433097,random_forest
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2024,35420.950211,35.24552903644778,12484.301291603717,random_forest
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2024,907631.112031,84.05620268244088,762920.2471376695,random_forest
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2024,12377.308895,97.76996356412887,12101.290396861183,random_forest
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2024,2016.820017,75.4462056279061,1521.6141771705907,random_forest
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2024,28741.495053,51.14560809971753,14700.012421807081,random_forest
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2024,2873.093941,82.56509864314403,2372.1728464968446,random_forest
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2024,2839.013895,54.364473855713726,1543.414966707355,random_forest
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2024,2847.311606,72.4192739326963,2062.0023916665946,random_forest
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2024,4221.805179,78.52982244364357,3315.376110985248,random_forest
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2024,56886.826888,84.97106021420339,48337.33992895213,random_forest
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2024,24.858166,84.9872983970001,21.126283714441623,random_forest
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2024,847.291316,79.74287879946165,675.6544871962437,random_forest
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2024,2205.302936,87.63258484829436,1932.5639665521264,random_forest
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2024,6833.091701,99.32489568814499,6786.961204293542,random_forest
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2024,5727.4713,96.99645123272772,5555.443906372977,random_forest
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2024,156.99009,54.43100242105716,85.45127968871982,random_forest
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2024,4629.563042,84.6432587718711,3918.613025646968,random_forest
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2024,940.562423,84.78548681307886,797.4604291214399,random_forest
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2024,71585.524698,27.41664395026363,19626.348426378692,random_forest
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2024,49054.720401,76.2367596943472,37397.72931084428,random_forest
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2024,33197.951357,91.82153569644744,30482.868755757012,random_forest
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2024,36539.758727,53.61346600973599,19590.231125139686,random_forest
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2024,22091.65778,55.96140739048152,12362.802609576807,random_forest
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2024,7697.368846,86.78506316778565,6680.1664152585545,random_forest
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2024,9476.514365,92.48887971872006,8764.721972572079,random_forest
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2025,241476.648036,89.77674092213341,216789.8646947317,random_forest
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2025,133197.556728,99.58572659065182,132645.75466857443,random_forest
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2025,9.178129,84.7109515180224,7.774880407451555,random_forest
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2025,17219.588293,33.00273055070332,5682.934326279244,random_forest
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2025,35420.950211,35.24669140751504,12484.713014480718,random_forest
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2025,907631.112031,84.37814810097376,765842.3239200322,random_forest
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2025,12377.308895,97.77449074006721,12101.85073941129,random_forest
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2025,2016.820017,75.69430156779083,1526.6178257475503,random_forest
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2025,28741.495053,51.14945133441194,14701.11702491665,random_forest
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2025,2873.093941,82.36282158987814,2366.3612367354285,random_forest
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2025,2839.013895,54.31854472543004,1542.1110323167484,random_forest
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2025,2847.311606,72.41348846997035,2061.8376615149377,random_forest
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2025,4221.805179,78.60173446158967,3318.4120962832203,random_forest
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2025,56886.826888,84.99622974493883,48351.65807633012,random_forest
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2025,24.858166,84.99997235000005,21.129434226717112,random_forest
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2025,847.291316,79.74581830678687,675.6793933865436,random_forest
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2025,2205.302936,87.61963145195217,1932.2783049222808,random_forest
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2025,6833.091701,99.31688269081063,6786.413668837687,random_forest
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2025,5727.4713,96.9180432901592,5550.953113965445,random_forest
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2025,156.99009,54.38235296563683,85.37490486487093,random_forest
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2025,4629.563042,84.48079819190127,3911.0918106788654,random_forest
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2025,940.562423,84.66735828402285,796.3493565662965,random_forest
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2025,71585.524698,27.41664395026362,19626.348426378685,random_forest
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2025,49054.720401,76.25241908209047,37405.41097971825,random_forest
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2025,33197.951357,92.14989605920928,30591.877669262354,random_forest
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2025,36539.758727,53.62001630391259,19592.624586827726,random_forest
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2025,22091.65778,55.9577689277105,12361.998812832979,random_forest
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2025,7697.368846,86.4217542654226,6652.2011889933165,random_forest
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2025,9476.514365,92.51500746547546,8767.197972246606,random_forest

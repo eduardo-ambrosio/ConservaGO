@@ -1,0 +1,14 @@
+.sites-runtime/
+node_modules/
+__pycache__/
+.venv/
+*.pyc
+.tmp/
+tmp/
+output/
+.openai/
+data/raw/
+docs/ConservaGO_Marcos_1_e_2.docx
+
+apresentacao/
+docs/*.png

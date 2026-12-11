@@ -1,0 +1,217 @@
+{
+  "scope": "27 Goiás state conservation units + National Parks of Chapada dos Veadeiros and Emas; Brasília excluded",
+  "vegetation_rows": 1189,
+  "prodes_rows": 464,
+  "prodes_units": 29,
+  "prodes_observed_years": [
+    2008,
+    2010,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "prodes_interpretation": "Observed PRODES polygon area clipped to each UC. The local files only contain usable geometries from 2008 onward; earlier years are flagged unavailable, not zero.",
+  "features_with_prodes": [
+    "unit_id",
+    "year",
+    "boundary_ha",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_5",
+    "delta_1",
+    "mean_3",
+    "prodes_cumulative_pct_boundary",
+    "prodes_latest_loss_pct_boundary",
+    "prodes_years_since_update",
+    "prodes_available"
+  ],
+  "prodes_features": [
+    "prodes_cumulative_pct_boundary",
+    "prodes_latest_loss_pct_boundary",
+    "prodes_years_since_update",
+    "prodes_available"
+  ],
+  "validation": {
+    "period": [
+      2019,
+      2020
+    ],
+    "scores": {
+      "ridge_with_prodes": {
+        "rows": 58,
+        "years": [
+          2019,
+          2020
+        ],
+        "mae_percentage_points": 0.41464952812378814,
+        "rmse_percentage_points": 0.5468965443606009,
+        "r2_percentage": 0.9992769786570941,
+        "mae_hectares": 62.31599608063052,
+        "rmse_hectares": 100.43618065691007
+      },
+      "random_forest_with_prodes": {
+        "rows": 58,
+        "years": [
+          2019,
+          2020
+        ],
+        "mae_percentage_points": 0.33787087492428236,
+        "rmse_percentage_points": 0.542197694241495,
+        "r2_percentage": 0.9992893494578432,
+        "mae_hectares": 136.5180778716088,
+        "rmse_hectares": 489.66427820584045
+      },
+      "ridge_vegetation_only": {
+        "rows": 58,
+        "years": [
+          2019,
+          2020
+        ],
+        "mae_percentage_points": 0.41188391813956704,
+        "rmse_percentage_points": 0.5615224686628216,
+        "r2_percentage": 0.9992377893082834,
+        "mae_hectares": 168.77199935887685,
+        "rmse_hectares": 643.5050722797052
+      },
+      "random_forest_vegetation_only": {
+        "rows": 58,
+        "years": [
+          2019,
+          2020
+        ],
+        "mae_percentage_points": 0.33614367990942884,
+        "rmse_percentage_points": 0.5495802207353057,
+        "r2_percentage": 0.9992698653700355,
+        "mae_hectares": 119.42295827183224,
+        "rmse_hectares": 410.0229872189737
+      }
+    },
+    "selected_model": "random_forest_vegetation_only"
+  },
+  "test": {
+    "period": [
+      2021,
+      2025
+    ],
+    "protocol": "Rolling one-step-ahead: for each year, observed target and PRODES inputs through the preceding year are available.",
+    "candidate_scores": {
+      "ridge_with_prodes": {
+        "rows": 145,
+        "years": [
+          2021,
+          2025
+        ],
+        "mae_percentage_points": 0.5349500902696844,
+        "rmse_percentage_points": 0.9329062819223205,
+        "r2_percentage": 0.9978952938560656,
+        "mae_hectares": 152.4014384349696,
+        "rmse_hectares": 442.08620200558585
+      },
+      "random_forest_with_prodes": {
+        "rows": 145,
+        "years": [
+          2021,
+          2025
+        ],
+        "mae_percentage_points": 0.5294072140573509,
+        "rmse_percentage_points": 0.9730957231401499,
+        "r2_percentage": 0.9977100470388647,
+        "mae_hectares": 223.0191843366558,
+        "rmse_hectares": 883.5994479877354
+      },
+      "ridge_vegetation_only": {
+        "rows": 145,
+        "years": [
+          2021,
+          2025
+        ],
+        "mae_percentage_points": 0.512723312205859,
+        "rmse_percentage_points": 0.9147261536695885,
+        "r2_percentage": 0.9979765260072337,
+        "mae_hectares": 162.91082034941033,
+        "rmse_hectares": 656.4181189090577
+      },
+      "random_forest_vegetation_only": {
+        "rows": 145,
+        "years": [
+          2021,
+          2025
+        ],
+        "mae_percentage_points": 0.5306923946424226,
+        "rmse_percentage_points": 0.975260961282514,
+        "r2_percentage": 0.9976998449390417,
+        "mae_hectares": 228.44313669101905,
+        "rmse_hectares": 931.427842492754
+      }
+    },
+    "selected_model": {
+      "rows": 145,
+      "years": [
+        2021,
+        2025
+      ],
+      "mae_percentage_points": 0.5306923946424226,
+      "rmse_percentage_points": 0.975260961282514,
+      "r2_percentage": 0.9976998449390417,
+      "mae_hectares": 228.44313669101905,
+      "rmse_hectares": 931.427842492754
+    },
+    "persistence_baseline": {
+      "rows": 145,
+      "years": [
+        2021,
+        2025
+      ],
+      "mae_percentage_points": 0.39451952359115044,
+      "rmse_percentage_points": 0.8514014546464467,
+      "r2_percentage": 0.9982469907426971,
+      "mae_hectares": 156.25523827586167,
+      "rmse_hectares": 659.1907151507562
+    },
+    "open_loop_five_year": {
+      "selected_model": {
+        "rows": 145,
+        "years": [
+          2021,
+          2025
+        ],
+        "mae_percentage_points": 0.8936665408779826,
+        "rmse_percentage_points": 1.4038492252874675,
+        "r2_percentage": 0.995233974439521,
+        "mae_hectares": 351.89746775982843,
+        "rmse_hectares": 1650.0527654356952
+      },
+      "persistence_baseline": {
+        "rows": 145,
+        "years": [
+          2021,
+          2025
+        ],
+        "mae_percentage_points": 0.6906643491948565,
+        "rmse_percentage_points": 1.1196455050616898,
+        "r2_percentage": 0.9969683677689178,
+        "mae_hectares": 360.8683605586172,
+        "rmse_hectares": 1596.7377483731123
+      }
+    }
+  },
+  "forecast_protocol": "The main test emulates annual refreshes. A separate open-loop five-year test freezes PRODES at 2020 and feeds predicted vegetation lags forward.",
+  "limitations": [
+    "PRODES source years before 2008 are unavailable as geometries in the local project files; 2009 and 2011 are not reporting years in the local layer sequence.",
+    "Fire and climate histories by UC are not present locally and were not fabricated or added.",
+    "There are 29 spatial units; unit-year rows are not independent observations.",
+    "The short validation/test windows make results preliminary."
+  ]
+}

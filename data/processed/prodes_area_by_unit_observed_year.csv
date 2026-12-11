@@ -1,0 +1,465 @@
+﻿id,name,year,prodes_loss_ha,source_file
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2008,119.45482310369509,desmatamento_prodes_2008.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2010,630.8430991881912,desmatamento_prodes_2010.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2012,111.38388923012558,desmatamento_prodes_2012.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2013,34.218898599009655,desmatamento_prodes_2013.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2014,38.48926059081328,desmatamento_prodes_2014.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2015,68.6911414065432,desmatamento_prodes_2015.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2016,5.033741251873032,desmatamento_prodes_2016.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2017,63.255852652044375,desmatamento_prodes_2017.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2018,5.403061051061973,desmatamento_prodes_2018.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2019,65.41469987029393,desmatamento_prodes_2019.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2020,26.03735878070376,desmatamento_prodes_2020.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2021,46.596147592871255,desmatamento_prodes_2021.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2022,47.22298716309571,desmatamento_prodes_2022.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2023,4.251937162852891,desmatamento_prodes_2023.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2024,21.97885395573384,desmatamento_prodes_2024.geojson
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,2025,3.461118567818708,desmatamento_prodes_2025.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2008,0.0,desmatamento_prodes_2008.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2010,0.0,desmatamento_prodes_2010.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2012,0.0,desmatamento_prodes_2012.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2013,0.0,desmatamento_prodes_2013.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2014,0.0,desmatamento_prodes_2014.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2015,0.0,desmatamento_prodes_2015.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2016,0.0,desmatamento_prodes_2016.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2017,0.0,desmatamento_prodes_2017.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2018,0.0,desmatamento_prodes_2018.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2019,4.0273799540559425,desmatamento_prodes_2019.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2020,0.0,desmatamento_prodes_2020.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2021,0.0,desmatamento_prodes_2021.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2022,0.0,desmatamento_prodes_2022.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2023,0.0,desmatamento_prodes_2023.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2024,0.0,desmatamento_prodes_2024.geojson
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2012,3.8570275766228224e-05,desmatamento_prodes_2012.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2008,78.03112510931096,desmatamento_prodes_2008.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2010,9.874157736803669,desmatamento_prodes_2010.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2012,28.293849132995923,desmatamento_prodes_2012.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2013,4.287156952354675,desmatamento_prodes_2013.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2014,2.3468573693767385,desmatamento_prodes_2014.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2015,72.10400558212315,desmatamento_prodes_2015.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2018,6.996386646298341,desmatamento_prodes_2018.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2020,18.948328838676233,desmatamento_prodes_2020.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2021,7.192231127994524,desmatamento_prodes_2021.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2024,6.284849376679873,desmatamento_prodes_2024.geojson
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2008,195.83615354860933,desmatamento_prodes_2008.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2010,105.33154900674654,desmatamento_prodes_2010.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2012,161.16454289013026,desmatamento_prodes_2012.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2013,64.28243364203773,desmatamento_prodes_2013.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2014,91.99318911466615,desmatamento_prodes_2014.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2015,191.22113011862967,desmatamento_prodes_2015.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2016,40.34126163861493,desmatamento_prodes_2016.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2017,26.193226453765945,desmatamento_prodes_2017.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2018,83.89135192835347,desmatamento_prodes_2018.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2019,14.387788739873452,desmatamento_prodes_2019.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2020,27.3353761719486,desmatamento_prodes_2020.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2021,55.823155667528454,desmatamento_prodes_2021.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2022,42.49817222190375,desmatamento_prodes_2022.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2023,212.91225632993263,desmatamento_prodes_2023.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2024,13.989987902033377,desmatamento_prodes_2024.geojson
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),2025,4.211427089837983,desmatamento_prodes_2025.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2008,3515.844683948833,desmatamento_prodes_2008.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2010,7518.187274004307,desmatamento_prodes_2010.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2012,3144.101513370085,desmatamento_prodes_2012.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2013,2121.508648444018,desmatamento_prodes_2013.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2014,2508.954631566331,desmatamento_prodes_2014.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2015,4199.30991117447,desmatamento_prodes_2015.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2016,2005.4328157724528,desmatamento_prodes_2016.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2017,2791.408577698847,desmatamento_prodes_2017.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2018,1933.0238814927477,desmatamento_prodes_2018.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2019,2337.97511409845,desmatamento_prodes_2019.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2020,2745.514024193573,desmatamento_prodes_2020.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2021,2092.605796335776,desmatamento_prodes_2021.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2022,3832.7658231871005,desmatamento_prodes_2022.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2023,1298.1288223848724,desmatamento_prodes_2023.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2024,1139.2804060663732,desmatamento_prodes_2024.geojson
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),2025,610.7179961326706,desmatamento_prodes_2025.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2008,7.3899876100794195,desmatamento_prodes_2008.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2010,1.2694383059867476,desmatamento_prodes_2010.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2012,10.420544729437298,desmatamento_prodes_2012.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2019,3.435833705893537,desmatamento_prodes_2019.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2014,3.830653353801442,desmatamento_prodes_2014.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2018,2.630176544682894,desmatamento_prodes_2018.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2020,1.6134620787467588,desmatamento_prodes_2020.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2021,15.963614812427757,desmatamento_prodes_2021.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2023,8.711407516935042,desmatamento_prodes_2023.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),2025,13.18484217548313,desmatamento_prodes_2025.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2008,182.8310615960748,desmatamento_prodes_2008.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2010,178.8404274785568,desmatamento_prodes_2010.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2012,303.4815991838672,desmatamento_prodes_2012.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2013,40.704088511595984,desmatamento_prodes_2013.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2014,84.29232183344581,desmatamento_prodes_2014.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2015,23.166627405607407,desmatamento_prodes_2015.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2016,1.912091857204124,desmatamento_prodes_2016.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2017,13.201947135562765,desmatamento_prodes_2017.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2018,39.10868064521761,desmatamento_prodes_2018.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2019,9.699704996188496,desmatamento_prodes_2019.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2020,3.2823964450022647,desmatamento_prodes_2020.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2021,15.72715088910865,desmatamento_prodes_2021.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2023,22.182714507026486,desmatamento_prodes_2023.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2024,3.414419630910125,desmatamento_prodes_2024.geojson
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2012,17.29567936107354,desmatamento_prodes_2012.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2014,0.09755705259207054,desmatamento_prodes_2014.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2019,2.7563476859642995,desmatamento_prodes_2019.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2012,2.350911560640185,desmatamento_prodes_2012.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2013,4.7686746636195325,desmatamento_prodes_2013.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2010,1.4409494683377062,desmatamento_prodes_2010.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2013,4.327994197616706,desmatamento_prodes_2013.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2015,3.3863824000851483,desmatamento_prodes_2015.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2022,0.8388809633041133,desmatamento_prodes_2022.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2010,0.06912790829767958,desmatamento_prodes_2010.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2012,1.0441976851053991,desmatamento_prodes_2012.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2015,20.462480794941367,desmatamento_prodes_2015.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2018,9.001324288049197,desmatamento_prodes_2018.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2008,181.18262563495907,desmatamento_prodes_2008.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2010,30.50292899906598,desmatamento_prodes_2010.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2012,51.45104350700405,desmatamento_prodes_2012.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2013,68.29151844557725,desmatamento_prodes_2013.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2014,32.947497172140466,desmatamento_prodes_2014.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2015,9.397301483266936,desmatamento_prodes_2015.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2017,2.327676598455012,desmatamento_prodes_2017.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2018,14.091589628617806,desmatamento_prodes_2018.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2019,27.383481883684027,desmatamento_prodes_2019.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2020,10.312207002598893,desmatamento_prodes_2020.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2021,39.91838824069079,desmatamento_prodes_2021.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2022,80.7002078615343,desmatamento_prodes_2022.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2023,13.718069191629894,desmatamento_prodes_2023.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2024,4.2541871188683,desmatamento_prodes_2024.geojson
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),2025,14.255086446494612,desmatamento_prodes_2025.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2008,6.577619474079338,desmatamento_prodes_2008.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2010,0.37500487358918055,desmatamento_prodes_2010.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:20,Monumento Natural de Paraúna,2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2017,0.0002783608343614594,desmatamento_prodes_2017.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2021,4.614426961214203,desmatamento_prodes_2021.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2010,0.5536792890669513,desmatamento_prodes_2010.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2022,5.548197019991502,desmatamento_prodes_2022.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2008,0.8004657922064067,desmatamento_prodes_2008.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2018,1.7597461541455197,desmatamento_prodes_2018.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2010,0.0,desmatamento_prodes_2010.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2020,0.0,desmatamento_prodes_2020.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2008,268.348685017332,desmatamento_prodes_2008.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2010,169.48582548547327,desmatamento_prodes_2010.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2012,209.02773837196702,desmatamento_prodes_2012.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2013,244.4688062296329,desmatamento_prodes_2013.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2014,93.19828159052435,desmatamento_prodes_2014.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2015,29.71380531392785,desmatamento_prodes_2015.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2016,31.474333135186004,desmatamento_prodes_2016.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2017,12.626871744307202,desmatamento_prodes_2017.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2018,54.834181150507604,desmatamento_prodes_2018.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2019,28.520496016571546,desmatamento_prodes_2019.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2020,10.496564006341636,desmatamento_prodes_2020.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2021,64.74877504104347,desmatamento_prodes_2021.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2022,10.014002309380441,desmatamento_prodes_2022.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2023,7.806622759468874,desmatamento_prodes_2023.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),2025,20.886823885054536,desmatamento_prodes_2025.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2008,268.9778868732049,desmatamento_prodes_2008.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2010,298.4319034074106,desmatamento_prodes_2010.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2012,137.90080329600534,desmatamento_prodes_2012.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2013,86.54376230731245,desmatamento_prodes_2013.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2014,363.29753850603896,desmatamento_prodes_2014.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2015,80.14339179727422,desmatamento_prodes_2015.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2016,161.4583867839451,desmatamento_prodes_2016.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2017,74.84119692067208,desmatamento_prodes_2017.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2018,104.53772901414749,desmatamento_prodes_2018.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2019,48.79067409145706,desmatamento_prodes_2019.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2020,42.703801088433494,desmatamento_prodes_2020.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2021,102.07755769284643,desmatamento_prodes_2021.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2022,71.9677550041459,desmatamento_prodes_2022.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2023,49.0687583473722,desmatamento_prodes_2023.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2024,70.87440385994324,desmatamento_prodes_2024.geojson
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),2025,34.3873697379331,desmatamento_prodes_2025.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2008,50.27429482907611,desmatamento_prodes_2008.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2010,139.64200404339798,desmatamento_prodes_2010.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2012,6.300931645584992,desmatamento_prodes_2012.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2013,0.0,desmatamento_prodes_2013.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2014,66.98881384356503,desmatamento_prodes_2014.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2015,171.86446122063577,desmatamento_prodes_2015.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2016,63.31754666297087,desmatamento_prodes_2016.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2017,249.12006260335608,desmatamento_prodes_2017.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2018,252.26740695637557,desmatamento_prodes_2018.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2019,318.0908971621961,desmatamento_prodes_2019.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2020,0.07027141026926555,desmatamento_prodes_2020.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2021,0.4651317056069181,desmatamento_prodes_2021.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2022,1.1494821430001025,desmatamento_prodes_2022.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2023,2.8216674135962636,desmatamento_prodes_2023.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:5,Legado Verdes do Cerrado,2025,0.005814958236527801,desmatamento_prodes_2025.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2008,194.54576299888254,desmatamento_prodes_2008.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2010,99.96900192872349,desmatamento_prodes_2010.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2012,281.23579272771576,desmatamento_prodes_2012.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2013,71.4985104429906,desmatamento_prodes_2013.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2014,87.90901688450029,desmatamento_prodes_2014.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2015,17.793872488835696,desmatamento_prodes_2015.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2016,20.5357079297197,desmatamento_prodes_2016.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2017,6.20648789447124,desmatamento_prodes_2017.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2018,48.08948025265747,desmatamento_prodes_2018.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2019,9.846772035056773,desmatamento_prodes_2019.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2020,5.455750324494257,desmatamento_prodes_2020.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2021,21.892351357665333,desmatamento_prodes_2021.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2022,15.789298205427205,desmatamento_prodes_2022.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2023,39.74812377506478,desmatamento_prodes_2023.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2024,3.414419630910125,desmatamento_prodes_2024.geojson
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2008,50.56042643796359,desmatamento_prodes_2008.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2010,84.47452833697733,desmatamento_prodes_2010.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2012,7.435185186147286,desmatamento_prodes_2012.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2013,84.02762930959484,desmatamento_prodes_2013.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2014,42.28357026186819,desmatamento_prodes_2014.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2015,60.72972776576409,desmatamento_prodes_2015.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2016,3.0387197437766407,desmatamento_prodes_2016.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2018,1.4335632708809671,desmatamento_prodes_2018.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2020,10.317318839675877,desmatamento_prodes_2020.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2021,35.44920000306157,desmatamento_prodes_2021.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2022,5.4359344283853215,desmatamento_prodes_2022.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2010,31.900752816459015,desmatamento_prodes_2010.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2013,5.682928689659465,desmatamento_prodes_2013.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2014,0.0,desmatamento_prodes_2014.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2018,0.5912862246185534,desmatamento_prodes_2018.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2019,0.0,desmatamento_prodes_2019.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2020,0.09694791854108996,desmatamento_prodes_2020.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),2025,0.0,desmatamento_prodes_2025.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2008,0.0,desmatamento_prodes_2008.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2010,41.95015108748147,desmatamento_prodes_2010.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2012,0.0,desmatamento_prodes_2012.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2013,77.39172680210653,desmatamento_prodes_2013.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2014,4.164022919622794,desmatamento_prodes_2014.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2015,0.0,desmatamento_prodes_2015.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2016,0.0,desmatamento_prodes_2016.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2017,0.0,desmatamento_prodes_2017.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2018,0.0,desmatamento_prodes_2018.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2019,5.148134644946269,desmatamento_prodes_2019.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2020,93.43835824894899,desmatamento_prodes_2020.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2021,0.0,desmatamento_prodes_2021.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2022,0.0,desmatamento_prodes_2022.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2023,0.0,desmatamento_prodes_2023.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2024,0.0,desmatamento_prodes_2024.geojson
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),2025,0.0,desmatamento_prodes_2025.geojson

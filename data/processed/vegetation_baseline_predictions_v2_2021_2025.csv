@@ -1,0 +1,146 @@
+﻿id,name,sphere,year,boundary_ha,prediction_pct,prediction_ha,model
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2021,241476.648036,89.82450117108763,216905.19454299996,persistence_baseline
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2021,133197.556728,99.5825408185711,132641.511298,persistence_baseline
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2021,9.178129,84.41283621095323,7.747519,persistence_baseline
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2021,17219.588293,33.018729142968596,5685.689218,persistence_baseline
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2021,35420.950211,35.11247799088582,12437.173347,persistence_baseline
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2021,907631.112031,84.06740351138812,763021.909346,persistence_baseline
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2021,12377.308895,97.888562972638,12115.969812000001,persistence_baseline
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2021,2016.820017,74.25228247325552,1497.5348960000001,persistence_baseline
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2021,28741.495053,51.148157428454844,14700.745137,persistence_baseline
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2021,2873.093941,81.97384232345225,2355.185497,persistence_baseline
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2021,2839.013895,54.583715660186996,1549.6392719999997,persistence_baseline
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2021,2847.311606,72.5121716446233,2064.647479,persistence_baseline
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2021,4221.805179,77.5689108130681,3274.808294,persistence_baseline
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2021,56886.826888,85.08932694611363,48404.61812,persistence_baseline
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2021,24.858166,85.01628800773153,21.13349,persistence_baseline
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2021,847.291316,79.85728169554379,676.623813,persistence_baseline
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2021,2205.302936,87.85123433037501,1937.38585,persistence_baseline
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2021,6833.091701,99.47518492990878,6797.230606,persistence_baseline
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2021,5727.4713,97.44072355281816,5580.889476,persistence_baseline
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2021,156.99009,55.217885409200036,86.68660800000002,persistence_baseline
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2021,4629.563042,85.44596827200955,3955.774968,persistence_baseline
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2021,940.562423,86.15013264249873,810.295775,persistence_baseline
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2021,71585.524698,26.867656268694436,19233.352714,persistence_baseline
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2021,49054.720401,75.87005025359659,37217.84101999999,persistence_baseline
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2021,33197.951357,91.54640670497807,30391.531567,persistence_baseline
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2021,36539.758727,53.66310071859057,19608.367527999995,persistence_baseline
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2021,22091.65778,56.14660438126703,12403.715694999999,persistence_baseline
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2021,7697.368846,88.7801856935985,6833.738355,persistence_baseline
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2021,9476.514365,92.77512497075183,8791.848045,persistence_baseline
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2022,241476.648036,89.81908218498425,216892.108957,persistence_baseline
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2022,133197.556728,99.5837453218964,132643.115667,persistence_baseline
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2022,9.178129,84.41283621095323,7.747519,persistence_baseline
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2022,17219.588293,33.116664544867,5702.553291,persistence_baseline
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2022,35420.950211,35.039694661115085,12411.3928,persistence_baseline
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2022,907631.112031,83.9001467835306,761503.835247,persistence_baseline
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2022,12377.308895,97.93060396914332,12121.173356,persistence_baseline
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2022,2016.820017,73.49581918593185,1482.2783929999998,persistence_baseline
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2022,28741.495053,51.90495778834877,14918.260875,persistence_baseline
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2022,2873.093941,81.85555826905696,2351.787085,persistence_baseline
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2022,2839.013895,54.569372370049635,1549.232064,persistence_baseline
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2022,2847.311606,72.57567660123533,2066.455663,persistence_baseline
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2022,4221.805179,77.19939454363913,3259.208037,persistence_baseline
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2022,56886.826888,84.99487760706755,48350.888888,persistence_baseline
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2022,24.858166,84.57041038345307,21.022653000000002,persistence_baseline
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2022,847.291316,78.94791052006958,668.9187900000001,persistence_baseline
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2022,2205.302936,87.86383278093092,1937.663684,persistence_baseline
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2022,6833.091701,99.55399612161592,6802.615847,persistence_baseline
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2022,5727.4713,97.4563076728119,5581.782052,persistence_baseline
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2022,156.99009,55.32705854235767,86.857999,persistence_baseline
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2022,4629.563042,86.0110663549746,3981.9365400000006,persistence_baseline
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2022,940.562423,86.16705655909455,810.454955,persistence_baseline
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2022,71585.524698,26.680307321311858,19099.237987,persistence_baseline
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2022,49054.720401,75.70136560444648,37135.09323700001,persistence_baseline
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2022,33197.951357,91.52240694392557,30383.564138,persistence_baseline
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2022,36539.758727,54.261269528716014,19826.936968,persistence_baseline
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2022,22091.65778,55.69225844218197,12303.343145,persistence_baseline
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2022,7697.368846,88.7539692157296,6831.720376,persistence_baseline
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2022,9476.514365,92.51767055175037,8767.45034,persistence_baseline
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2023,241476.648036,89.8002546302829,216846.64480900002,persistence_baseline
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2023,133197.556728,99.57122464703595,132626.438434,persistence_baseline
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2023,9.178129,84.41283621095323,7.747519,persistence_baseline
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2023,17219.588293,32.96401620303245,5676.267874999999,persistence_baseline
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2023,35420.950211,34.870003013539424,12351.286406000001,persistence_baseline
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2023,907631.112031,83.46809626619816,757582.410332,persistence_baseline
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2023,12377.308895,97.87115266949148,12113.814885,persistence_baseline
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2023,2016.820017,73.20668768431804,1476.447131,persistence_baseline
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2023,28741.495053,51.82146301552729,14894.263229,persistence_baseline
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2023,2873.093941,81.6141697470518,2344.851766,persistence_baseline
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2023,2839.013895,54.313299900210595,1541.962131,persistence_baseline
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2023,2847.311606,72.42399734734195,2062.136882,persistence_baseline
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2023,4221.805179,76.53695795989736,3231.2412549999995,persistence_baseline
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2023,56886.826888,84.97238842336745,48338.095505,persistence_baseline
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2023,24.858166,84.57041038345307,21.022653000000002,persistence_baseline
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2023,847.291316,78.91565408183646,668.645484,persistence_baseline
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2023,2205.302936,87.89596378608368,1938.37227,persistence_baseline
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2023,6833.091701,99.55399612161592,6802.615847,persistence_baseline
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2023,5727.4713,97.45233005357878,5581.554235,persistence_baseline
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2023,156.99009,58.81813686456259,92.33864599999998,persistence_baseline
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2023,4629.563042,85.96583068195316,3979.842326,persistence_baseline
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2023,940.562423,86.66718700072924,815.1589939999999,persistence_baseline
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2023,71585.524698,26.469259828627603,18948.158532000005,persistence_baseline
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2023,49054.720401,75.25353752958598,36915.41242700001,persistence_baseline
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2023,33197.951357,91.51113173914035,30379.821001,persistence_baseline
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2023,36539.758727,54.20467977629183,19806.259209,persistence_baseline
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2023,22091.65778,55.56861482850654,12276.028221,persistence_baseline
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2023,7697.368846,87.6282130679645,6745.066773,persistence_baseline
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2023,9476.514365,92.29237374769703,8746.100055999997,persistence_baseline
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2024,241476.648036,89.76268180047184,216755.915199,persistence_baseline
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2024,133197.556728,99.56576349205781,132619.164309,persistence_baseline
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2024,9.178129,84.41283621095323,7.747519,persistence_baseline
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2024,17219.588293,32.80707497110424,5649.243241,persistence_baseline
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2024,35420.950211,34.43230931510258,12196.251139,persistence_baseline
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2024,907631.112031,83.254097178986,755640.088037,persistence_baseline
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2024,12377.308895,98.1845896316705,12152.609946,persistence_baseline
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2024,2016.820017,72.33189732864497,1458.8041839999999,persistence_baseline
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2024,28741.495053,52.19558990698409,15001.792891,persistence_baseline
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2024,2873.093941,81.514733388246,2341.994866,persistence_baseline
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2024,2839.013895,54.20598358853753,1538.915406,persistence_baseline
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2024,2847.311606,72.51449759306743,2064.7137059999995,persistence_baseline
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2024,4221.805179,76.3529399232849,3223.472372,persistence_baseline
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2024,56886.826888,84.59266946413409,48122.085438,persistence_baseline
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2024,24.858166,84.57041038345307,21.022653000000002,persistence_baseline
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2024,847.291316,79.32977139116576,672.154264,persistence_baseline
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2024,2205.302936,87.98458625912788,1940.326664,persistence_baseline
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2024,6833.091701,99.55399612161592,6802.615847,persistence_baseline
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2024,5727.4713,97.46298692059791,5582.164604,persistence_baseline
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2024,156.99009,57.56260665880247,90.367588,persistence_baseline
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2024,4629.563042,86.61810090110876,4010.039587,persistence_baseline
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2024,940.562423,87.15084474515521,819.708097,persistence_baseline
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2024,71585.524698,26.174643366864217,18737.255792,persistence_baseline
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2024,49054.720401,74.63635897566677,36612.657213,persistence_baseline
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2024,33197.951357,91.51466912910568,30380.995341999995,persistence_baseline
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2024,36539.758727,54.34018102404204,19855.771038,persistence_baseline
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2024,22091.65778,55.47495179875088,12255.336505,persistence_baseline
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2024,7697.368846,88.47981310573668,6810.617569,persistence_baseline
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2024,9476.514365,91.77621045056053,8697.185767,persistence_baseline
+parques_nacionais_federais:0,PARQUE NACIONAL DA CHAPADA DOS VEADEIROS,Federal,2025,241476.648036,89.79044362363165,216822.953519,persistence_baseline
+parques_nacionais_federais:2,PARQUE NACIONAL DAS EMAS,Federal,2025,133197.556728,99.54758977881963,132594.957367,persistence_baseline
+uc_estaduais:0,Parque Natural Colaborativo Jardim Ingá,Estadual,2025,9.178129,84.41283621095323,7.747519,persistence_baseline
+uc_estaduais:1,Área de Proteção Ambiental da Serra da Jiboia (APA Serra da Jiboia),Estadual,2025,17219.588293,32.4134410708817,5581.461104,persistence_baseline
+uc_estaduais:10,Área de Proteção Ambiental Serra das Galés e da Portaria (APA Serra das Galés e da Portaria),Estadual,2025,35420.950211,34.47109263660628,12209.98856,persistence_baseline
+uc_estaduais:11,Área de Proteção Ambiental Pouso Alto (APA Pouso Alto),Estadual,2025,907631.112031,83.15869980316637,754774.231774,persistence_baseline
+uc_estaduais:12,Parque Estadual da Serra de Caldas Novas (PESCaN),Estadual,2025,12377.308895,98.22201861594567,12157.242647,persistence_baseline
+uc_estaduais:13,Parque Estadual Águas Lindas (PEAL),Estadual,2025,2016.820017,72.38479986784066,1459.8711329999999,persistence_baseline
+uc_estaduais:14,Parque Estadual da Serra Dourada (PESD),Estadual,2025,28741.495053,52.06356918596722,14963.848162,persistence_baseline
+uc_estaduais:15,Parque Estadual da Serra de Jaraguá (PESJ),Estadual,2025,2873.093941,81.59424317967333,2344.279257,persistence_baseline
+uc_estaduais:16,Parque Estadual do João Leite (PEJoL),Estadual,2025,2839.013895,54.32187636404647,1542.205618,persistence_baseline
+uc_estaduais:17,Parque Estadual dos Pirineus (PEP),Estadual,2025,2847.311606,72.44488227608481,2062.7315409999997,persistence_baseline
+uc_estaduais:18,Parque Estadual de Paraúna (PEPa),Estadual,2025,4221.805179,76.32581403870603,3222.32717,persistence_baseline
+uc_estaduais:19,Parque Estadual de Terra Ronca (PETeR),Estadual,2025,56886.826888,84.49051323539169,48063.972001,persistence_baseline
+uc_estaduais:2,Área de Relevante Interesse Ecológico Águas de São João (ARIE Águas de São João),Estadual,2025,24.858166,84.57041038345307,21.022653000000002,persistence_baseline
+uc_estaduais:20,Monumento Natural de Paraúna,Estadual,2025,847.291316,79.39016195463992,672.665948,persistence_baseline
+uc_estaduais:21,Parque Estadual Altamiro de Moura Pacheco (PEAMP),Estadual,2025,2205.302936,87.97561792209032,1940.128885,persistence_baseline
+uc_estaduais:22,Estação Ecológica da Chapada de Nova Roma (ESEC CNR),Estadual,2025,6833.091701,99.55399612161592,6802.615847,persistence_baseline
+uc_estaduais:23,Parque Estadual Águas do Paraíso (PEAP),Estadual,2025,5727.4713,97.47598873171133,5582.909279,persistence_baseline
+uc_estaduais:24,Parque Estadual Telma Ortegal (PETO),Estadual,2025,156.99009,57.617202461633084,90.45329799999999,persistence_baseline
+uc_estaduais:25,Parque Estadual do Araguaia (PEA),Estadual,2025,4629.563042,87.29572301609886,4041.41053,persistence_baseline
+uc_estaduais:26,Parque Estadual da Mata Atlântica (PEMA),Estadual,2025,940.562423,87.71552656425867,825.019282,persistence_baseline
+uc_estaduais:3,Área de Proteção Ambiental João Leite (APA João Leite),Estadual,2025,71585.524698,26.01213209731526,18620.921247,persistence_baseline
+uc_estaduais:4,Área de Proteção Ambiental Serra Geral de Goiás (APA Serra Geral de Goiás),Estadual,2025,49054.720401,74.30290960593666,36449.084556999995,persistence_baseline
+uc_estaduais:5,Legado Verdes do Cerrado,Estadual,2025,33197.951357,91.49357094468859,30373.991177,persistence_baseline
+uc_estaduais:6,Área de Proteção Ambiental Dr. Sulivan Silvestre (APA Dr. Sulivan Silvestre),Estadual,2025,36539.758727,54.13409391612593,19780.467306,persistence_baseline
+uc_estaduais:7,Área de Proteção Ambiental dos Pireneus,Estadual,2025,22091.65778,55.19557848682191,12193.618309,persistence_baseline
+uc_estaduais:8,Floresta Estadual do Araguaia (FEA),Estadual,2025,7697.368846,88.51546618479401,6813.361917999999,persistence_baseline
+uc_estaduais:9,Área de Proteção Ambiental Encantado (APA Encantado),Estadual,2025,9476.514365,91.19585939655778,8642.188716,persistence_baseline

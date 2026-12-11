@@ -1,0 +1,92 @@
+{
+  "dataset": "data\\processed\\vegetation_by_unit_go_1985_2025.csv",
+  "scope": "27 Goiás state conservation units + National Parks of Chapada dos Veadeiros and Emas; Brasília excluded",
+  "rows": 1189,
+  "units": 29,
+  "years": [
+    1985,
+    2025
+  ],
+  "supervised_rows": 1044,
+  "features": [
+    "unit_id",
+    "year",
+    "boundary_ha",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_5",
+    "delta_1",
+    "mean_3"
+  ],
+  "target": "native_vegetation_ha / boundary_ha * 100",
+  "validation": {
+    "period": [
+      2019,
+      2020
+    ],
+    "models": {
+      "ridge": {
+        "rows": 58,
+        "years": [
+          2019,
+          2020
+        ],
+        "mae_percentage_points": 0.5931982226237619,
+        "rmse_percentage_points": 0.8613251481959655,
+        "r2_percentage": 0.9982066088839516,
+        "mae_hectares": 258.1407351504126,
+        "rmse_hectares": 1108.990408171455
+      },
+      "random_forest": {
+        "rows": 58,
+        "years": [
+          2019,
+          2020
+        ],
+        "mae_percentage_points": 0.43681050864410637,
+        "rmse_percentage_points": 0.7121700809053999,
+        "r2_percentage": 0.9987739499257065,
+        "mae_hectares": 236.58143549918748,
+        "rmse_hectares": 1028.9113837511738
+      }
+    },
+    "selected_model": "random_forest"
+  },
+  "test": {
+    "period": [
+      2021,
+      2025
+    ],
+    "selected_model": {
+      "rows": 145,
+      "years": [
+        2021,
+        2025
+      ],
+      "mae_percentage_points": 0.8936665408779852,
+      "rmse_percentage_points": 1.4038492252874688,
+      "r2_percentage": 0.995233974439521,
+      "mae_hectares": 351.8974677598246,
+      "rmse_hectares": 1650.0527654356863
+    },
+    "persistence_baseline": {
+      "rows": 145,
+      "years": [
+        2021,
+        2025
+      ],
+      "mae_percentage_points": 0.6906643491948565,
+      "rmse_percentage_points": 1.1196455050616898,
+      "r2_percentage": 0.9969683677689178,
+      "mae_hectares": 360.8683605586172,
+      "rmse_hectares": 1596.7377483731123
+    }
+  },
+  "evaluation": "Recursive multi-year forecast: test predictions use only observations through 2020; later lags use earlier predictions.",
+  "limitations": [
+    "Only 29 distinct units and 41 annual observations per unit are available.",
+    "The validation and test windows are short; the metrics are preliminary.",
+    "A one-year model forecast does not establish long-term ecological change or causality."
+  ]
+}

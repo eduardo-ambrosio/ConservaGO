@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ConservaGO — Vegetação e pressões nas UCs de Goiás</title>
+  <meta name="description" content="Explore a vegetação nativa e as pressões de fogo e desmatamento nas unidades de conservação de Goiás.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318322d'/%3E%3Cpath d='M8 10h16M8 16h12M8 22h8' stroke='%23d4ed88' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=11"><link rel="stylesheet" href="styles/styles.css?v=11"><link rel="stylesheet" href="styles/readability.css?v=11"><link rel="stylesheet" href="styles/map.css?v=11">
+  <script defer src="data/data.js?v=11"></script><script defer src="data/impact-data.js?v=11"></script><script defer src="vendor/leaflet/leaflet.js?v=11"></script><script type="module" src="js/main.js?v=11"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para a listagem</a>
+  <aside class="sidebar">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✳</span><span>ConservaGO<span class="brand-small">VEGETAÇÃO & PRESSÕES</span></span></a>
+    <div class="workspace"><span class="state-icon">GO</span><div>Dados ambientais<small>Goiás, Brasil</small></div></div>
+    <nav aria-label="Bases de dados" id="navigation"></nav><a class="nav-item contours-link" href="#contornos-vegetacao">Análise das UCs</a>
+    <div class="sidebar-note"><span class="small-label">FOCO DO PROJETO</span><strong>Vegetação nas UCs</strong><p>Série histórica do MapBiomas e estimativa experimental de 2026, comparadas com registros de fogo e desmatamento.</p></div>
+  </aside>
+  <div class="workspace-main">
+    <header class="topbar"><span>Acervo ambiental <span class="crumb">/</span> <strong>Explorar dados</strong></span><span class="top-tag">GOIÁS · GO</span></header>
+    <main id="main">
+      <div class="page-heading"><div><p class="eyebrow">CONSERVAÇÃO DO CERRADO · GOIÁS</p><h1 id="title">Vegetação e pressões nas áreas protegidas</h1><p class="subtitle" id="subtitle">Acompanhe a cobertura nativa histórica e explore sua relação espacial com fogo e desmatamento.</p></div><span class="view-label">DADOS HISTÓRICOS + ESTIMATIVA EXPERIMENTAL</span></div>
+      <section class="stats" aria-label="Resumo dos resultados filtrados" hidden>
+        <div class="stat"><span id="stat1-label">Registros encontrados</span><strong id="stat1">—</strong><small id="stat1-note">Na seleção atual</small></div>
+        <div class="stat"><span id="stat2-label">Municípios na seleção</span><strong id="stat2">—</strong><small id="stat2-note">Com registros nesta base</small></div>
+        <div class="stat"><span id="stat3-label">Área dos registros</span><strong id="stat3">—</strong><small id="stat3-note">Soma das áreas informadas, em hectares</small></div>
+      </section>
+      <nav class="analysis-tabs" aria-label="Modos de análise">
+        <button type="button" class="analysis-tab active" data-analysis-tab="summary" aria-selected="true">Resumo e estimativas</button>
+        <button type="button" class="analysis-tab" data-analysis-tab="map" aria-selected="false">Mapa da previsão</button>
+        <button type="button" class="analysis-tab" data-analysis-tab="pressure" aria-selected="false">Fogo e desmatamento</button>
+        <button type="button" class="analysis-tab" data-analysis-tab="compare" aria-selected="false">Comparar duas UCs</button>
+      </nav>
+      <section class="forecast-panel analysis-view" data-analysis-view="summary" aria-labelledby="forecast-heading" id="forecast-2026">
+        <div class="impact-heading"><div><p class="eyebrow">RESULTADO DO MODELO · 2026</p><h2 id="forecast-heading">Estimativa de área com vegetação nativa</h2><p>Consulte a estimativa por unidade de conservação calculada pelo modelo supervisionado.</p></div><span class="data-badge forecast-badge">Experimental</span></div>
+        <p class="forecast-selected-name" aria-live="polite">Unidade selecionada: <strong id="forecast-unit-name">Carregando…</strong></p>
+        <div class="forecast-summary" aria-live="polite"><div><span>Observado · <strong id="forecast-observed-year">—</strong></span><strong id="forecast-observed-area">—</strong><small id="forecast-observed-percent">—</small></div><div><span>Estimativa · 2026</span><strong id="forecast-area">—</strong><small id="forecast-percent">—</small></div><div><span>Diferença estimada vs. observado</span><strong id="forecast-delta-ha">—</strong><small id="forecast-delta-pp">—</small></div></div>
+        <p class="forecast-method"><strong>Como ler:</strong> o percentual é a parte da área total da UC que tem vegetação nativa — não a porcentagem que será perdida. “Observado” é o último ano disponível no MapBiomas. “Estimativa” é o resultado experimental do Random Forest para 2026. A diferença compara os dois valores agregados; não mostra onde haveria mudança dentro da UC nem confirma uma perda futura.</p>
+        <details class="forecast-details"><summary>Ver estimativas de todas as unidades</summary><div class="table-scroll forecast-table-wrap" tabindex="0" role="region" aria-label="Dados observados e estimativas de vegetação nativa por unidade de conservação"><table class="forecast-table"><caption>Comparação por unidade de conservação</caption><thead><tr><th scope="col">Unidade de conservação</th><th scope="col">Esfera</th><th scope="col" class="numeric">Observado (ha / %)</th><th scope="col" class="numeric">Estimativa 2026 (ha / %)</th></tr></thead><tbody id="forecast-result"><tr><td colspan="4">Carregando dados…</td></tr></tbody></table></div></details>
+      </section>
+      <section class="forecast-panel analysis-view" data-analysis-view="map" id="contornos-vegetacao" aria-labelledby="contours-heading">
+        <div class="impact-heading"><div><p class="eyebrow">VEGETAÇÃO NAS UCS</p><h2 id="contours-heading">Mapa de vegetação observada e prevista</h2><p>Selecione uma unidade para comparar a cobertura observada em 2025 com a estimativa espacial de 2026.</p></div><span class="data-badge forecast-badge">Previsão experimental</span></div>
+        <div class="map-toolbar">
+          <label for="contours-unit">Unidade de conservação<select id="contours-unit" disabled></select></label>
+          <fieldset class="map-layers"><legend>Camadas visíveis</legend>
+            <label><input data-contour-layer="observada" type="checkbox" checked disabled>Vegetação observada · 2025</label>
+            <label><input data-contour-layer="contorno" type="checkbox" checked disabled>Contorno preliminar · 2026</label>
+            <label><input data-contour-layer="ganho" type="checkbox" checked disabled>Ganho estimado</label>
+            <label><input data-contour-layer="perda" type="checkbox" checked disabled>Perda estimada</label>
+            <label><input data-contour-layer="cenario" type="checkbox" disabled>Cenário exploratório</label>
+          </fieldset>
+        </div>
+        <div class="forecast-legend"><span>Cinza · cobertura observada</span><span>Azul · contorno preliminar</span><span>Verde · ganho</span><span>Vermelho · perda</span><span>Ocre · cenário exploratório</span></div>
+        <div id="contours-map" role="region" aria-label="Mapa da cobertura de vegetação dentro da unidade selecionada"></div>
+        <p id="contours-status" class="map-note" role="status">Carregando o mapa de vegetação…</p>
+      </section>
+
+      <section class="comparison-panel analysis-view" data-analysis-view="compare" aria-labelledby="compare-heading">
+        <div class="impact-heading"><div><p class="eyebrow">COMPARAÇÃO ENTRE ÁREAS</p><h2 id="compare-heading">Compare duas unidades de conservação</h2><p>Escolha as UCs e o indicador. O mesmo gráfico atualiza para as duas áreas.</p></div><span class="data-badge">Séries observadas + estimativa experimental</span></div>
+        <div class="compare-controls">
+          <label for="compare-unit-a">Área A<select id="compare-unit-a"></select></label>
+          <label for="compare-unit-b">Área B<select id="compare-unit-b"></select></label>
+          <label for="compare-chart-type">Gráfico<select id="compare-chart-type"><option value="history">Evolução da vegetação</option><option value="change">Mudança desde o primeiro ano</option><option value="forecast">Observado e estimativa de 2026</option><option value="fire">Área atingida por queimadas</option><option value="prodes">Desmatamento PRODES por ano</option></select></label>
+          <label for="compare-metric">Mostrar em<select id="compare-metric"><option value="percent">Percentual da área (%)</option><option value="hectares">Hectares (ha)</option></select></label>
+        </div>
+        <div class="compare-summary" aria-live="polite"><article><h3 id="compare-name-a">Área A</h3><p><strong id="compare-current-a">—</strong><span id="compare-percent-a">—</span></p></article><article><h3 id="compare-name-b">Área B</h3><p><strong id="compare-current-b">—</strong><span id="compare-percent-b">—</span></p></article></div>
+        <div class="compare-chart-heading"><h3 id="compare-chart-title">Evolução da vegetação nativa</h3><p id="compare-chart-help">A porcentagem considera a área total de cada unidade.</p></div>
+        <div id="comparison-chart" role="img" aria-label="Gráfico comparativo entre duas unidades de conservação"></div>
+        <p id="comparison-context" class="map-note">Dados observados do MapBiomas; estimativas futuras são identificadas separadamente.</p>
+        <details class="compare-details"><summary>Ver resumo dos indicadores das duas áreas</summary><div class="table-scroll"><table class="compare-table"><thead><tr><th scope="col">Indicador</th><th scope="col" id="compare-table-a">Área A</th><th scope="col" id="compare-table-b">Área B</th></tr></thead><tbody id="compare-summary-table"></tbody></table></div></details>
+      </section>
+      <section class="impact-panel analysis-view" data-analysis-view="pressure" aria-labelledby="impact-heading">
+        <div class="map-heading"><div><p class="eyebrow">TERRITÓRIO E OCORRÊNCIAS</p><h2>Mapa ambiental de Goiás</h2><p>Explore os polígonos e localize as unidades da tabela.</p></div><button id="map-reset" type="button">Ver Goiás inteiro</button></div>
+        <div class="map-toolbar">
+          <label for="fire-year">Período das queimadas<select id="fire-year"><option value="2026">Janeiro a agosto de 2026</option><option value="2025">2025 · ano completo</option></select></label>
+          <label for="loss-year">Período do desmatamento<select id="loss-year"><option value="2026">2026</option></select></label>
+          <fieldset class="map-layers"><legend>Camadas visíveis</legend>
+            <label><input id="layer-fire" type="checkbox" checked><span class="legend-swatch fire"></span>Queimadas</label>
+            <label><input id="layer-loss" type="checkbox" checked><span class="legend-swatch loss"></span>Desmatamento</label>
+            <label><input id="layer-forecast" type="checkbox" checked><span class="legend-swatch units"></span>Estimativa de vegetação nativa por UC · 2026</label>
+            <label><input id="layer-units" type="checkbox" checked><span class="legend-swatch units"></span>UCs e parques</label>
+            <label><input id="layer-cities" type="checkbox"><span class="legend-swatch cities"></span>Municípios</label>
+          </fieldset>
+        </div>
+        <div class="forecast-legend" aria-label="Legenda da estimativa experimental de vegetação nativa por unidade de conservação"><strong>Estimativa de vegetação nativa na UC inteira:</strong><span><i class="forecast-low"></i>0–39%</span><span><i class="forecast-midlow"></i>40–59%</span><span><i class="forecast-midhigh"></i>60–79%</span><span><i class="forecast-high"></i>80–100%</span></div>
+        <div id="environment-map" role="region" aria-label="Mapa interativo de Goiás com queimadas, desmatamento e unidades de conservação" aria-busy="true"></div>
+        <div class="map-feedback"><p id="map-status" role="status">Carregando mapa…</p><button id="map-retry" type="button" hidden>Tentar novamente</button><p id="map-selection" aria-live="polite">Selecione uma unidade no mapa ou na tabela.</p></div>
+        <p class="map-note">A cor uniforme em cada polígono mostra uma estimativa experimental do percentual total de vegetação nativa por UC em 2026; não mostra quais partes dentro da unidade terão vegetação. O modelo atual extrapola a série histórica agregada do MapBiomas e não usa diretamente as camadas de fogo e desmatamento para gerar essa estimativa. Para ver as manchas estimadas dentro das UCs, consulte o Mapa de vegetação acima. Não é uma observação nem uma previsão validada para orientar decisões.</p>
+        <div class="impact-heading"><div><p class="eyebrow">ÁREAS DE PRESERVAÇÃO</p><h2 id="impact-heading">Unidades por percentual atingido</h2></div><span class="impact-scope" id="impact-count">30 unidades com limites disponíveis</span></div>
+        <div class="impact-controls">
+          <label for="impact-metric">Ocorrência<select id="impact-metric"><option value="fire">Queimadas</option><option value="deforestation">Desmatamento</option></select></label>
+          <label for="impact-order">Ordenar unidades por<select id="impact-order"><option value="areaHa">Maior área atingida (ha)</option><option value="percent">Maior percentual atingido (%)</option></select></label><p class="monitoring-period" id="monitoring-period" aria-live="polite"></p>
+        </div>
+        <p class="ranking-note">A tabela considera todas as unidades, independentemente das camadas visíveis e do enquadramento do mapa. Clique no nome para localizar.</p><div class="table-scroll impact-table-wrap" tabindex="0" role="region" aria-label="Tabela de unidades; role horizontalmente para consultar todas as colunas"><table class="impact-table"><caption class="sr-only">Ranking de unidades por área ou percentual atingido</caption><thead><tr><th scope="col">Posição</th><th scope="col">Unidade de conservação</th><th scope="col" class="numeric">Área atingida (ha)</th><th scope="col" class="numeric">Atingido (%)</th><th scope="col" class="numeric">Área da unidade (ha)</th></tr></thead><tbody id="impact-result"></tbody></table></div>
+        <details class="impact-method"><summary>Como o percentual é calculado</summary><p>Área atingida dentro do limite da unidade ÷ área total da unidade × 100. As áreas são calculadas a partir dos polígonos fornecidos, usando uma projeção equivalente. Sobreposições entre registros são contadas uma única vez.</p><p>São listadas todas as unidades com limites disponíveis, inclusive aquelas sem interseção identificada. A ordem é decrescente por hectares ou percentual atingido, conforme a seleção, com desempate pelo nome. Zero significa ausência de interseção nos registros fornecidos, não comprovação de ausência de impacto. Queimadas não equivalem necessariamente à perda permanente de vegetação. Os totais geográficos podem diferir dos valores cadastrais.</p><p>Queimadas mantêm os períodos da base anterior. O ranking de desmatamento acompanha o período PRODES selecionado e usa somente polígonos do novo acervo recortados a Goiás, com denominador na área integral da unidade. Ano PRODES/classe de mapeamento não equivale necessariamente ao ano civil. Alertas DETER não entram nesse cálculo. A soma dos polígonos não é a taxa oficial de desmatamento do INPE.</p></details>
+      </section>
+      <section class="list-panel" aria-labelledby="list-heading" hidden>
+        <div class="panel-heading"><div><h2 id="list-heading">Lista de registros</h2><span id="result-count" aria-live="polite"></span></div><button class="text-button" id="reset">Limpar filtros</button></div>
+        <div class="filters">
+          <div class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="search" aria-label="Buscar na base selecionada" placeholder="Buscar município, área ou código…"></div>
+          <label><span id="filter-label">Município</span><select id="filter"></select></label>
+          <label><span>Ordenar por</span><select id="sort"><option value="name">Nome · A–Z</option><option value="area-desc">Maior área</option><option value="area-asc">Menor área</option><option value="recent">Mais recentes</option></select></label>
+        </div>
+        <div class="table-scroll"><table><thead><tr><th id="col-name">Município / área</th><th id="col-type">Classificação</th><th id="col-date">Período</th><th class="numeric" id="col-value">Área (ha)</th><th><span class="sr-only">Detalhes</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+        <div class="empty" id="empty" hidden><strong>Nenhum registro encontrado</strong><p>Tente outro termo ou limpe os filtros para consultar toda a base.</p><button id="empty-reset">Limpar filtros</button></div>
+        <footer class="pagination"><span id="page-summary" aria-live="polite"></span><div><label class="page-size">Por página <select id="page-size"><option>8</option><option>15</option><option>30</option></select></label><button id="previous" aria-label="Página anterior">‹</button><span id="page-number"></span><button id="next" aria-label="Próxima página">›</button></div></footer>
+      </section>
+      <div class="source-note" hidden><span aria-hidden="true">ⓘ</span><p id="source-note"></p></div>
+      <footer class="page-footer"><span>CERRADO EM LISTA</span><span>Consulta aos dados fornecidos · Sem atualização automática</span></footer>
+    </main>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-heading"><span class="eyebrow">DETALHES DO REGISTRO</span><button id="close-detail" aria-label="Fechar detalhes">×</button></div><h2 id="detail-title"></h2><p id="detail-source"></p><dl id="detail-fields"></dl><p class="dialog-note">Campos descritivos da base original. Geometria não exibida nesta consulta.</p></dialog>
+  <noscript>Ative o JavaScript para consultar os registros e utilizar os filtros.</noscript>
+</body>
+</html>
